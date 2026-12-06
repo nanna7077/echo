@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Ghost body (pixel art) -->
+    <path
+        android:fillColor="#F8F9FA"
+        android:pathData="
+            M9,6 h6 v1 h1 v1 h1 v8 h-1 v1 h-1 v-1 h-1 v-1 h-1 v1 h-2 v-1 h-1 v1 h-1 v1 h-1 v-1 h-1 v-8 h1 v-1 h1 z" />
+
+    <!-- Subtle pixel shading on bottom-right -->
+    <path
+        android:fillColor="#D4D8E2"
+        android:pathData="
+            M15,8 h1 v8 h-1 z
+            M14,15 h1 v1 h-1 z
+            M7,15 h1 v1 h-1 z" />
+
+    <!-- Ghost eyes -->
+    <path
+        android:fillColor="#050507"
+        android:pathData="
+            M9,10 h2 v2 h-2 z
+            M13,10 h2 v2 h-2 z" />
+
+    <!-- Headphone headband (hot pink) -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="
+            M8,4 h8 v1 h-8 z
+            M7,5 h1 v1 h-1 z
+            M16,5 h1 v1 h-1 z
+            M6,6 h1 v2 h-1 z
+            M17,6 h1 v2 h-1 z" />
+
+    <!-- Headphone earcups (hot pink) -->
+    <path
+        android:fillColor="#FF2E93"
+        android:pathData="
+            M4,8 h3 v5 h-3 z
+            M17,8 h3 v5 h-3 z" />
+
+    <!-- Earcup inner pixel highlight -->
+    <path
+        android:fillColor="#FF6EB4"
+        android:pathData="
+            M5,9 h1 v3 h-1 z
+            M18,9 h1 v3 h-1 z
+            M9,4 h6 v1 h-6 z" />
+</vector>

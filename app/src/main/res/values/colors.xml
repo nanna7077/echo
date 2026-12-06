@@ -1,0 +1,12 @@
+<resources>
+    <color name="ic_launcher_bg">#050507</color>
+    <color name="bg_canvas">#050507</color>
+    <color name="bg_surface">#0C0D12</color>
+    <color name="bg_surface_elevated">#15131B</color>
+    <color name="border_subtle">#2D1829</color>
+    <color name="text_primary">#F8F9FA</color>
+    <color name="text_secondary">#7A7F8E</color>
+    <color name="accent_live">#FF2E93</color>
+    <color name="accent_pink_soft">#FF6EB4</color>
+    <color name="accent_danger">#FF4D6D</color>
+</resources>

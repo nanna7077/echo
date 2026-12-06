@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Echo" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_live</item>
+        <item name="colorOnPrimary">@color/bg_canvas</item>
+        <item name="colorSecondary">@color/accent_pink_soft</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="android:statusBarColor">@color/bg_canvas</item>
+        <item name="android:navigationBarColor">@color/bg_canvas</item>
+        <item name="android:windowBackground">@color/bg_canvas</item>
+    </style>
+</resources>

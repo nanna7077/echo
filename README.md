@@ -2,9 +2,6 @@
 
 An end-to-end encrypted, peer-to-peer voice and shared-music companion for Android.
 
-- **Author**: [nannan.in](https://nannan.in)
-- **Repository**: [github.com/nanna7077/echo](https://github.com/nanna7077/echo)
-
 ## Features
 
 - **Three E2EE Transports**:

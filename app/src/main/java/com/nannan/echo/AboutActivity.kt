@@ -41,6 +41,9 @@ class AboutActivity : AppCompatActivity() {
 
         binding.btnProfile.setOnClickListener { openUrl("https://nannan.in") }
         binding.btnRepo.setOnClickListener { openUrl("https://github.com/nanna7077/echo") }
+        binding.btnPrivacyPolicy.setOnClickListener {
+            openUrl("https://github.com/nanna7077/echo/blob/main/PRIVACY_POLICY.md")
+        }
 
         val density = resources.displayMetrics.density
         val delta = 10f * density
